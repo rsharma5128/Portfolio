@@ -6,12 +6,35 @@ comments: true
 ---
 
 <div style="display: flex; flex-wrap: wrap; gap: 10px;">
-    <a href="{{site.baseurl}}" style="text-decoration: none;">
-        <div style="background-color: #FF0000; color: black; padding: 10px 20px; border-radius: 5px; font-weight: bold;">
-            Link back to homepage
-        </div>
-    </a>
+  <a href="https://rsharma5128.opencodingsociety.com/" style="text-decoration: none;">
+    <div style="
+      display: inline-block;
+      padding: 10px 20px;
+      border-radius: 999px;
+      background: #1a0a2e;
+      border: 1.5px solid #7c3aed;
+      color: #fff;
+      font-weight: bold;
+      font-family: system-ui, sans-serif;
+      cursor: pointer;
+      animation: pulse 2.8s ease-in-out infinite, textglow 2.8s ease-in-out infinite;
+      transition: transform 0.15s;
+    ">
+      🔗 Link back to the homepage
+    </div>
+  </a>
 </div>
+
+<style>
+  @keyframes pulse {
+    0%, 100% { box-shadow: 0 0 18px 6px #a78bfa, 0 0 40px 12px #7c3aed55; }
+    50%       { box-shadow: 0 0 28px 10px #c4b5fd, 0 0 60px 20px #7c3aed88; }
+  }
+  @keyframes textglow {
+    0%, 100% { text-shadow: 0 0 8px #e9d5ff, 0 0 20px #c084fc, 0 0 40px #a855f7; }
+    50%       { text-shadow: 0 0 14px #f3e8ff, 0 0 30px #e879f9, 0 0 60px #c026d3; }
+  }
+</style>
 
 ## Where I have been
 
